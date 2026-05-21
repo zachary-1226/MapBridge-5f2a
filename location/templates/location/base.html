@@ -1,0 +1,49 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>MapBridge</title>
+	<link rel="stylesheet" href="{% static 'assets/css/main.css' %}">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+	<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+<!-- navbar -->
+<header>
+	<nav>
+		<div class="nav-wrapper navbar">
+		  	<a href="#!" class="brand-logo logo center">MapBridge</a>
+		</div>
+	</nav>
+</header>
+
+{% block content %}
+
+{% endblock %}
+
+<!--Footer-->
+<footer class="page-footer footer-content">
+	<div class="container">
+	  	<div class="row">
+			<div class="col l6 s12">
+		  		<h5 class="white-text logo">MapBridge</h5>
+				<p class="grey-text text-lighten-4">计算任意地点之间的距离</p>
+				本产品包含由 MaxMind 创建的 GeoLite2 数据，可从 
+				<a href="https://www.maxmind.com">https://www.maxmind.com</a> 获取。
+			</div>
+	  	</div>
+	</div>
+	<div class="footer-copyright">
+	  	<div class="container center">
+	  		MapBridge Copyright ©2026 Zachary 
+	  	</div>
+	</div>
+</footer>
+
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+<script src="{% static 'assets/js/main.js' %}"></script>
+</html>
